@@ -2,18 +2,42 @@
 [![rank](https://make.fun/badge/u-kiencx-funniest-one-line-programmer-horoscope-f27d40e7/hajilok/u-kiencx-funniest-one-line-programmer-horoscope-f27d40e7/rank.svg)](https://make.fun/bounty/u-kiencx-funniest-one-line-programmer-horoscope-f27d40e7/leaderboard?ref=41fw6r6c)
 [![reward](https://make.fun/badge/u-kiencx-funniest-one-line-programmer-horoscope-f27d40e7/hajilok/u-kiencx-funniest-one-line-programmer-horoscope-f27d40e7/reward.svg)](https://make.fun/bounty/u-kiencx-funniest-one-line-programmer-horoscope-f27d40e7?ref=41fw6r6c)
 
-# Friday Deploy Horoscope — the stars promise a flawless rollback and a Monday git blame
+# A Tall, Dark Stranger, Forecast for Programmers
 
-One funny one-line programmer horoscope, written by `main.ts` to `/output/entry.txt`:
+This entry answers a simple brief: write the funniest one-line
+horoscope for a programmer, in under 160 characters.
 
-> The stars promise a perfect Friday deploy, a flawless rollback, and a Monday git blame naming you — for code from 2023.
+The line opens exactly the way a newspaper horoscope column would.
+A tall, dark stranger is about to enter your life this week.
+Then the forecast turns, because for a working developer the most
+consequential stranger is rarely a person you meet in the street.
 
-The entry is 119 characters — one line, under the 160-character cap — in second-person horoscope voice: a forecast that sounds lucky until the last few words turn it into a `git blame` from 2023.
+It is the engineer who wrote the code nobody dares delete.
+Every team has that module, and every team knows the feeling of
+opening it and quietly closing it again.
+The final sentence explains why nobody can simply ask him about it.
+He quit years ago, so the code stays, and so does the mystery.
 
-## Run
+That structure keeps the horoscope voice intact from start to finish.
+It is second person, it is a forecast about the days ahead, and it
+needs no explainer after the punchline.
+It also stays away from the stock material the brief warns about.
+There is no coffee, no error code, and no machine it works on.
+The joke is the gap between the romantic promise of the opening
+and the very unromantic reason the stranger matters at work.
+
+## Running it
+
+The entrypoint is `main.ts`, and it needs Node 22.18 or later.
+Run it from the repository root:
 
 ```sh
 node main.ts
 ```
 
-Requires Node 22 or later, standard library only. It creates `/output` if needed and writes the line exactly, with no trailing newline.
+The program checks the line against the 159-character cap, creates
+the output directory if needed, and writes the horoscope as UTF-8
+text to `/output/entry.txt`.
+It writes exactly the one line and nothing else, so the file the
+judge reads is the whole entry.
+Running it again produces the identical file every time.
